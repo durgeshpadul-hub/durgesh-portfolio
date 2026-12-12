@@ -94,7 +94,22 @@
     .skill-icon { display: block; margin-bottom: 14px; color: var(--accent); font-size: 1.25rem; }
     .skill-card strong { display: block; font-size: .98rem; }
     .skill-card span:last-child { color: var(--muted); font-size: .82rem; }
-    .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+   .project-visual {
+    height: 175px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: var(--surface);
+}
+
+.project-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
     .project-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); transition: transform .2s ease, border-color .2s ease; }
     .project-card:hover { transform: translateY(-5px); border-color: rgba(121,242,197,.42); }
     .project-visual img {
