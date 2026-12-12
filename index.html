@@ -146,7 +146,12 @@
     :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
     @media (max-width: 850px) {
       .skills-grid { grid-template-columns: repeat(2, 1fr); }
-      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+      .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+}
       .about-grid { gap: 28px; }
     }
     @media (max-width: 680px) {
